@@ -1,0 +1,6 @@
+{:name "janet-query"
+ :description "Engine-agnostic compositional query trees for Janet over duckdb and rayforce - inert trees, verified refusals, one backend per execution"
+ :author "Phill Clarke <phill@mimosadev.org>"
+ :license "AGPL-3.0"
+ :version "0.1.2"
+ :dependencies ["janet-kit" "janet-duckdb" "janet-rayforce"]}

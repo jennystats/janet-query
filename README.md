@@ -507,6 +507,13 @@ jennystats/query)`. janet-kit (which publishes the docstring and
 contract-guard module `jennystats/typed`), janet-duckdb and
 janet-rayforce are declared dependencies and install with it.
 
+The native bundle route declares the same dependencies in `bundle/info.jdn`.
+Install [janet-kit](https://github.com/jennystats/janet-kit),
+[janet-duckdb](https://github.com/jennystats/janet-duckdb) and
+[janet-rayforce](https://github.com/jennystats/janet-rayforce) with
+`janet-pm install`. Then run `janet-pm install` from the clone.
+`janet-pm test` runs the suite through the bundle's `check` hook.
+
 Dependency versions: the rayforce backend requires janet-rayforce 0.1.5 or
 later (it merges multi-batch parquet files through the binding's batch
 concat and reads column names through the binding's name accessors). The
